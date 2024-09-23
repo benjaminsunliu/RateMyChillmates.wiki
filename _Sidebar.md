@@ -19,7 +19,7 @@
 
 #### [Architecture](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/wiki/)
 #### [Database](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/wiki/)
-#### [Interface](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/wiki/)
+#### [Interface](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/wiki/Interface)
 #### [Components](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/wiki/)
 
 </details>
