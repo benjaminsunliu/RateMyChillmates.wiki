@@ -1,5 +1,6 @@
 ## Meetings
 - [Meeting 1](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/blob/master/meeting_minutes/team6_Sprint1_meeting1_2024-09-14.txt)
+- [Meeting 2](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/blob/master/meeting_minutes/team6_Sprint1_meeting2_2024-09-19.txt)
 
 ## Sprint Plan
 The sprint plan can be found [here](https://docs.google.com/spreadsheets/d/1ozaMjaeOTEgtV9U4M3ek0Z_PJC4Lt4VAN3ONpwH12xY/edit?gid=0#gid=0).  
