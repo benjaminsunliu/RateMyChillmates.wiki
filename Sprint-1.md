@@ -13,6 +13,7 @@ The sprint plan can be found [here](https://docs.google.com/spreadsheets/d/1ozaM
 TODO: Eventually paste in a figure of the sprint plan.
 
 ## Sprint Backlog
+The sprint backlog can be found [here](https://github.com/users/benjaminsunliu/projects/1)
 
 ## Time contributions
 The time that each member spent on this sprint's activities will be tracked [here](https://docs.google.com/spreadsheets/d/1E2WcrNk0cz8o3uZfdS8O23rjXkkyNMS_aYXORwzW1Oc/edit?gid=0#gid=0).  
