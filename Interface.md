@@ -9,8 +9,6 @@ In our initial design, instructor dashboard page will have three main tabs:
 
 ## Sprint 2
 ### Student Dashboard
-<img src="## Sprint 1
-### Instructor Dashboard
 <img src="https://github.com/en4395/Photo-Dump/blob/main/SOEN341_Sprint-2_UI-1.png" width = 800px></br>  
 The student dashboard has less functionality than the instructor dashboard. This initial design is similar to the instructor dashboard, though has two tabs:
 * _Assessments_: will list the student's teammates. To review a teammate, the user will click the "Assess" button beside that teammate's name; this will open a pop-up form. Once the student completes the form, they will be prompted to submit their finalised peer assessment.
