@@ -1,3 +1,4 @@
+See the diagrams in detail on the [Miro design board](https://miro.com/app/board/uXjVLcZIGfo=/)
 # User Interface
 ## Sprint 1
 ### Instructor Dashboard
