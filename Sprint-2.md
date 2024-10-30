@@ -1,5 +1,5 @@
 ## Meetings
-- [Meeting 1](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/blob/master/meeting_minutes/team6_Sprint2_meeting1_2024-10-13.txt)
+- [Meeting 1](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/blob/master/meeting_minutes/Sprint2/team6_Sprint2_meeting1_2024-10-13.txt)
 - [UI Team Meeting](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/blob/master/meeting_minutes/Sprint2/team6_Sprint2_UI_Meeting_2024-10-20.txt)
 - [Backend Team Meeting](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/blob/master/meeting_minutes/Sprint2/team6_Sprint2_Backend_Meeting_2024-10-20)
 - [Database Team Meeting 1](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/blob/master/meeting_minutes/Sprint2/team6_Sprint2_DBTeam_meeting_2024-10-29)
