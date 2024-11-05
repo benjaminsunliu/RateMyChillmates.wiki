@@ -1,0 +1,14 @@
+## Meetings
+
+## Member Roles
+The background of members and finalized roles can be found [here](https://docs.google.com/spreadsheets/d/1Oq3KV8tEmA3mTNtqpsNKc6BiPeTDcDdNtmp7xgBD-GE/edit?gid=0#gid=0)
+
+## Sprint Plan
+The sprint plan can be found [here](https://docs.google.com/spreadsheets/d/1ozaMjaeOTEgtV9U4M3ek0Z_PJC4Lt4VAN3ONpwH12xY/edit?gid=0#gid=0).  
+
+## Sprint Backlog
+The sprint backlog can be found [here](https://github.com/users/benjaminsunliu/projects/1)
+
+## Time contributions
+We've split our time contributions into 6 seperate sheet:
+- [Ella Noyes](https://docs.google.com/spreadsheets/d/1XD6kETjcUEw7UbSOd8U0dUvujXgabuOQROd6x5gIo3E/edit?usp=sharing)
