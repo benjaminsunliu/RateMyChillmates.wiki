@@ -9,7 +9,7 @@
 
 #### [Sprint 1](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/wiki/Sprint-1)
 #### [Sprint 2](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/wiki/Sprint-2)
-#### [Sprint 3](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/wiki/)
+#### [Sprint 3](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/wiki/Sprint-3)
 #### [Sprint 4](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/wiki/)
 
 </details>
