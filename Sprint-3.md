@@ -1,7 +1,7 @@
 ## Meetings
 - [Meeting 1](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/blob/master/meeting_minutes/Sprint%203/team6_Sprint3_meeting1_2024-11-03)
 - [Database Team Meeting 1](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/blob/master/meeting_minutes/Sprint%203/team6_Sprint3_DBTeam_meeting_2024-11-12)
--[UI Team Meeting](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/blob/master/meeting_minutes/Sprint%203/UI_Meeting_2024_11_03)
+- [UI Team Meeting](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/blob/master/meeting_minutes/Sprint%203/UI_Meeting_2024_11_03)
 
 ## Member Roles
 The background of members and finalized roles can be found [here](https://docs.google.com/spreadsheets/d/1Oq3KV8tEmA3mTNtqpsNKc6BiPeTDcDdNtmp7xgBD-GE/edit?gid=0#gid=0)
