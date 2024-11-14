@@ -1,6 +1,7 @@
 ## Meetings
 - [Meeting 1](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/blob/master/meeting_minutes/Sprint%203/team6_Sprint3_meeting1_2024-11-03)
 - [Database Team Meeting 1](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/blob/master/meeting_minutes/Sprint%203/team6_Sprint3_DBTeam_meeting_2024-11-12)
+- [Database Team Meeting 2](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/blob/master/meeting_minutes/Sprint%203/Team6_Sprint3_DBmeeting2_2024-11-13)
 - [UI Team Meeting](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/blob/master/meeting_minutes/Sprint%203/UI_Meeting_2024_11_03)
 
 ## Member Roles
