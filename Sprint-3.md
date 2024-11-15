@@ -16,5 +16,5 @@ The sprint backlog can be found [here](https://github.com/users/benjaminsunliu/p
 ## Time contributions
 We've split our time contributions into 6 seperate sheet:
 - [Ella Noyes](https://docs.google.com/spreadsheets/d/1XD6kETjcUEw7UbSOd8U0dUvujXgabuOQROd6x5gIo3E/edit?usp=sharing)
-- [Mehrad Mostaan](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/blob/master/time_contributions/Time%20Contributions%20Mehrad%20Mostaan.pdf)
+- [Mehrad Mostaan](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/blob/master/time_contributions/Time%20Contributions%20Mehrad.pdf)
 - [Mustafa Alawadi](https://github.com/benjaminsunliu/Group6-SOEN341_Project_F24/blob/master/time_contributions/Time%20Contributions%20Mustafa.pdf)
